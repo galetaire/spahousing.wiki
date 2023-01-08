@@ -10,7 +10,7 @@ Feel free to fork the site and build your own visualizations. We encourage the r
   - [xls_spain_stats.xlsx](https://github.com/galetaire/spahousing/blob/main/public/docs/xls_spain_stats.xlsx)
   - [xml_spain_stats.xml](https://github.com/galetaire/spahousing/blob/main/public/docs/xml_spain_stats.xml)
 
-# Pending fixes and improvements
+# Fixes and improvements
 
 - ...
 
