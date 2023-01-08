@@ -1,6 +1,6 @@
-## Welcome to the [spainhousing.xyz](https://spainhousing.xyz) wiki!
+# Welcome to the [spainhousing.xyz](https://spainhousing.xyz) wiki!
 
-## Introduction 
+# Introduction 
 
 Feel free to fork the site and build your own visualizations. We encourage the review and verification of the database, errors can occur, and there are not such thing as "enough eyes". If encountered, creation of ``Issues`` and ``Pull requests`` for the database are welcome.
 
@@ -10,11 +10,11 @@ Feel free to fork the site and build your own visualizations. We encourage the r
   - [xls_spain_stats.xlsx](https://github.com/galetaire/spahousing/blob/main/public/docs/xls_spain_stats.xlsx)
   - [xml_spain_stats.xml](https://github.com/galetaire/spahousing/blob/main/public/docs/xml_spain_stats.xml)
 
-### Pending fixes and improvements 🔧:
+# Pending fixes and improvements 🔧:
 
 - ...
 
-### Proposed new additions 📝:
+# Proposed new additions 📝:
 
 - New indicator representing inequality, using wage quartiles.
 - New indicator representing productivity, using GDP and worked hours.
