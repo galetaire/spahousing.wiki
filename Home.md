@@ -1,4 +1,4 @@
-# Welcome to the [spainhousing.xyz](https://spainhousing.xyz) wiki!
+**Welcome to the [spainhousing.xyz](https://spainhousing.xyz) wiki!**
 
 # About the database 
 
