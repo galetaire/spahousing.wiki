@@ -14,10 +14,6 @@ The database can be found in [spahousing/public/docs/](https://github.com/galeta
 
 Full review and modification is better to be done in ``.ods`` or ``.xlsx``, since some indicators are originated from other internal indicators, and the formulas can only be seen and edited in the two mentioned formats.
 
-# Fixes and improvements
-
-- ...
-
 # Proposed new additions
 
 - New indicator representing inequality, using wage quartiles.
